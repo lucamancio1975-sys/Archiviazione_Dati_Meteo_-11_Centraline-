@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-11-30 03:30:55",
+  "updated_at": "2026-11-30 04:30:49",
   "stations_count": 13,
   "stations": {
     "TOS11000008": {
       "id": "TOS11000008",
       "name": "Braccagni",
       "area": "Grosseto Nord / Maremma",
-      "timestamp": "2026-11-30 04:00",
-      "temperature_c": 5.8,
-      "humidity_rh": 74.5,
+      "timestamp": "2026-11-30 05:00",
+      "temperature_c": 4.4,
+      "humidity_rh": 78.5,
       "rainfall_mm": 0.0,
       "leaf_wetness": false,
-      "vpd_kpa": 0.235
+      "vpd_kpa": 0.18
     },
     "TOS11000006": {
       "id": "TOS11000006",
       "name": "Capalbio",
       "area": "Maremma Sud / Bassa Toscana",
-      "timestamp": "2026-11-29 23:00",
-      "temperature_c": 6.13,
-      "humidity_rh": 76.3,
+      "timestamp": "2026-11-30 00:00",
+      "temperature_c": 4.25,
+      "humidity_rh": 82.5,
       "rainfall_mm": 0.0,
       "leaf_wetness": false,
-      "vpd_kpa": 0.224
+      "vpd_kpa": 0.145
     },
     "TOS11000038": {
       "id": "TOS11000038",
       "name": "Ottavo (Castiglion Fiorentino)",
       "area": "Valdichiana / Arezzo",
-      "timestamp": "2026-11-30 04:00",
-      "temperature_c": 3.7,
-      "humidity_rh": 80.5,
+      "timestamp": "2026-11-30 05:00",
+      "temperature_c": 3.35,
+      "humidity_rh": 82.5,
       "rainfall_mm": 0.0,
       "leaf_wetness": false,
-      "vpd_kpa": 0.155
+      "vpd_kpa": 0.136
     },
     "TOS03002459": {
       "id": "TOS03002459",
@@ -50,45 +50,45 @@
       "id": "TOS03003079",
       "name": "Manciano",
       "area": "Colline del Fiora / Maremma",
-      "timestamp": "2026-11-30 04:00",
-      "temperature_c": 5.12,
-      "humidity_rh": 78.5,
+      "timestamp": "2026-11-30 05:00",
+      "temperature_c": 4.85,
+      "humidity_rh": 80.0,
       "rainfall_mm": 0.0,
       "leaf_wetness": false,
-      "vpd_kpa": 0.188
+      "vpd_kpa": 0.172
     },
     "TOS11000051": {
       "id": "TOS11000051",
       "name": "Montenero",
       "area": "Amiata / Val d'Orcia",
-      "timestamp": "2026-11-30 04:00",
-      "temperature_c": 4.7,
-      "humidity_rh": 83.0,
+      "timestamp": "2026-11-30 05:00",
+      "temperature_c": 5.45,
+      "humidity_rh": 78.5,
       "rainfall_mm": 0.0,
       "leaf_wetness": false,
-      "vpd_kpa": 0.145
+      "vpd_kpa": 0.193
     },
     "TOS11000014": {
       "id": "TOS11000014",
       "name": "Pitigliano",
       "area": "Area del Tufo / Maremma",
-      "timestamp": "2026-11-30 04:00",
-      "temperature_c": 5.9,
+      "timestamp": "2026-11-30 05:00",
+      "temperature_c": 5.85,
       "humidity_rh": 76.0,
       "rainfall_mm": 0.0,
       "leaf_wetness": false,
-      "vpd_kpa": 0.223
+      "vpd_kpa": 0.222
     },
     "TOS11000005": {
       "id": "TOS11000005",
       "name": "Rispescia",
       "area": "Grosseto Sud / Parco Maremma",
-      "timestamp": "2026-11-30 04:00",
-      "temperature_c": 5.25,
-      "humidity_rh": 79.0,
+      "timestamp": "2026-11-30 05:00",
+      "temperature_c": 4.6,
+      "humidity_rh": 79.5,
       "rainfall_mm": 0.0,
       "leaf_wetness": false,
-      "vpd_kpa": 0.186
+      "vpd_kpa": 0.174
     },
     "TOS03003099": {
       "id": "TOS03003099",
@@ -105,45 +105,45 @@
       "id": "TOS11000042",
       "name": "Stiacciole",
       "area": "Grosseto Est",
-      "timestamp": "2026-11-30 04:00",
-      "temperature_c": 5.75,
-      "humidity_rh": 74.0,
+      "timestamp": "2026-11-30 05:00",
+      "temperature_c": 3.15,
+      "humidity_rh": 81.0,
       "rainfall_mm": 0.0,
       "leaf_wetness": false,
-      "vpd_kpa": 0.239
+      "vpd_kpa": 0.146
     },
     "TOS11000041": {
       "id": "TOS11000041",
       "name": "Massa Marittima Valpiana",
       "area": "Colline Metallifere / Maremma",
-      "timestamp": "2026-11-30 04:00",
-      "temperature_c": 4.15,
-      "humidity_rh": 79.0,
+      "timestamp": "2026-11-30 05:00",
+      "temperature_c": 3.25,
+      "humidity_rh": 81.0,
       "rainfall_mm": 0.0,
       "leaf_wetness": false,
-      "vpd_kpa": 0.173
+      "vpd_kpa": 0.146
     },
     "TOS11000037": {
       "id": "TOS11000037",
       "name": "Cesa",
       "area": "Valdichiana / Arezzo",
-      "timestamp": "2026-11-30 04:00",
+      "timestamp": "2026-11-30 05:00",
       "temperature_c": 1.25,
-      "humidity_rh": 89.5,
+      "humidity_rh": 89.0,
       "rainfall_mm": 0.0,
       "leaf_wetness": false,
-      "vpd_kpa": 0.07
+      "vpd_kpa": 0.074
     },
     "TOS11000013": {
       "id": "TOS11000013",
       "name": "Casotto dei Pescatori",
       "area": "Marina di Grosseto / Costa",
-      "timestamp": "2026-11-30 04:00",
-      "temperature_c": 6.1,
-      "humidity_rh": 75.5,
+      "timestamp": "2026-11-30 05:00",
+      "temperature_c": 6.3,
+      "humidity_rh": 76.0,
       "rainfall_mm": 0.0,
       "leaf_wetness": false,
-      "vpd_kpa": 0.231
+      "vpd_kpa": 0.229
     }
   }
 }
