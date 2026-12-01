@@ -1,15 +1,7 @@
 {
-  "updated_at": "2026-12-01 14:30:53",
+  "updated_at": "2026-12-01 15:30:57",
   "stations": {
     "TOS11000008": [
-      {
-        "timestamp": "2026-11-29 16:00",
-        "temperature_c": 11.07,
-        "humidity_rh": 59.0,
-        "rainfall_mm": 0.0,
-        "leaf_wetness": false,
-        "vpd_kpa": 0.542
-      },
       {
         "timestamp": "2026-11-29 17:00",
         "temperature_c": 9.18,
@@ -380,22 +372,22 @@
       },
       {
         "timestamp": "2026-12-01 15:00",
-        "temperature_c": 11.15,
-        "humidity_rh": 61.5,
+        "temperature_c": 11.1,
+        "humidity_rh": 61.2,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.511
+        "vpd_kpa": 0.512
+      },
+      {
+        "timestamp": "2026-12-01 16:00",
+        "temperature_c": 10.35,
+        "humidity_rh": 63.5,
+        "rainfall_mm": 0.0,
+        "leaf_wetness": false,
+        "vpd_kpa": 0.459
       }
     ],
     "TOS11000006": [
-      {
-        "timestamp": "2026-11-29 11:00",
-        "temperature_c": 13.4,
-        "humidity_rh": 59.5,
-        "rainfall_mm": 0.0,
-        "leaf_wetness": false,
-        "vpd_kpa": 0.623
-      },
       {
         "timestamp": "2026-11-29 12:00",
         "temperature_c": 14.9,
@@ -766,22 +758,22 @@
       },
       {
         "timestamp": "2026-12-01 10:00",
-        "temperature_c": 11.03,
-        "humidity_rh": 65.7,
-        "rainfall_mm": 0.0,
-        "leaf_wetness": false,
-        "vpd_kpa": 0.452
-      }
-    ],
-    "TOS11000038": [
-      {
-        "timestamp": "2026-11-29 16:00",
-        "temperature_c": 8.05,
+        "temperature_c": 11.2,
         "humidity_rh": 65.2,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.375
+        "vpd_kpa": 0.463
       },
+      {
+        "timestamp": "2026-12-01 11:00",
+        "temperature_c": 12.9,
+        "humidity_rh": 61.3,
+        "rainfall_mm": 0.0,
+        "leaf_wetness": false,
+        "vpd_kpa": 0.576
+      }
+    ],
+    "TOS11000038": [
       {
         "timestamp": "2026-11-29 17:00",
         "temperature_c": 6.9,
@@ -1152,22 +1144,22 @@
       },
       {
         "timestamp": "2026-12-01 15:00",
-        "temperature_c": 8.15,
-        "humidity_rh": 62.0,
+        "temperature_c": 7.9,
+        "humidity_rh": 62.8,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.412
+        "vpd_kpa": 0.397
+      },
+      {
+        "timestamp": "2026-12-01 16:00",
+        "temperature_c": 7.0,
+        "humidity_rh": 65.5,
+        "rainfall_mm": 0.0,
+        "leaf_wetness": false,
+        "vpd_kpa": 0.346
       }
     ],
     "TOS03002459": [
-      {
-        "timestamp": "2026-11-29 16:00",
-        "temperature_c": 12.4,
-        "humidity_rh": 57.8,
-        "rainfall_mm": 0.0,
-        "leaf_wetness": false,
-        "vpd_kpa": 0.612
-      },
       {
         "timestamp": "2026-11-29 17:00",
         "temperature_c": 9.5,
@@ -1538,22 +1530,22 @@
       },
       {
         "timestamp": "2026-12-01 15:00",
-        "temperature_c": 13.35,
-        "humidity_rh": 46.5,
+        "temperature_c": 13.28,
+        "humidity_rh": 48.0,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.82
+        "vpd_kpa": 0.793
+      },
+      {
+        "timestamp": "2026-12-01 16:00",
+        "temperature_c": 12.0,
+        "humidity_rh": 55.5,
+        "rainfall_mm": 0.0,
+        "leaf_wetness": false,
+        "vpd_kpa": 0.625
       }
     ],
     "TOS03003079": [
-      {
-        "timestamp": "2026-11-29 16:00",
-        "temperature_c": 8.29,
-        "humidity_rh": 65.5,
-        "rainfall_mm": 0.0,
-        "leaf_wetness": false,
-        "vpd_kpa": 0.381
-      },
       {
         "timestamp": "2026-11-29 17:00",
         "temperature_c": 6.98,
@@ -1924,22 +1916,22 @@
       },
       {
         "timestamp": "2026-12-01 15:00",
-        "temperature_c": 8.45,
-        "humidity_rh": 69.5,
+        "temperature_c": 8.3,
+        "humidity_rh": 70.5,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.34
+        "vpd_kpa": 0.325
+      },
+      {
+        "timestamp": "2026-12-01 16:00",
+        "temperature_c": 7.43,
+        "humidity_rh": 72.5,
+        "rainfall_mm": 0.0,
+        "leaf_wetness": false,
+        "vpd_kpa": 0.287
       }
     ],
     "TOS11000051": [
-      {
-        "timestamp": "2026-11-29 16:00",
-        "temperature_c": 9.28,
-        "humidity_rh": 65.8,
-        "rainfall_mm": 0.0,
-        "leaf_wetness": false,
-        "vpd_kpa": 0.402
-      },
       {
         "timestamp": "2026-11-29 17:00",
         "temperature_c": 8.03,
@@ -2310,22 +2302,22 @@
       },
       {
         "timestamp": "2026-12-01 15:00",
-        "temperature_c": 10.6,
-        "humidity_rh": 61.0,
+        "temperature_c": 10.2,
+        "humidity_rh": 61.8,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.498
+        "vpd_kpa": 0.476
+      },
+      {
+        "timestamp": "2026-12-01 16:00",
+        "temperature_c": 8.95,
+        "humidity_rh": 64.5,
+        "rainfall_mm": 0.0,
+        "leaf_wetness": false,
+        "vpd_kpa": 0.406
       }
     ],
     "TOS11000014": [
-      {
-        "timestamp": "2026-11-29 16:00",
-        "temperature_c": 9.0,
-        "humidity_rh": 66.5,
-        "rainfall_mm": 0.0,
-        "leaf_wetness": false,
-        "vpd_kpa": 0.385
-      },
       {
         "timestamp": "2026-11-29 17:00",
         "temperature_c": 7.65,
@@ -2696,22 +2688,22 @@
       },
       {
         "timestamp": "2026-12-01 15:00",
-        "temperature_c": 10.4,
-        "humidity_rh": 64.0,
+        "temperature_c": 10.12,
+        "humidity_rh": 64.2,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.454
+        "vpd_kpa": 0.443
+      },
+      {
+        "timestamp": "2026-12-01 16:00",
+        "temperature_c": 9.0,
+        "humidity_rh": 66.5,
+        "rainfall_mm": 0.0,
+        "leaf_wetness": false,
+        "vpd_kpa": 0.385
       }
     ],
     "TOS11000005": [
-      {
-        "timestamp": "2026-11-29 16:00",
-        "temperature_c": 11.22,
-        "humidity_rh": 61.2,
-        "rainfall_mm": 0.0,
-        "leaf_wetness": false,
-        "vpd_kpa": 0.518
-      },
       {
         "timestamp": "2026-11-29 17:00",
         "temperature_c": 9.97,
@@ -3082,11 +3074,19 @@
       },
       {
         "timestamp": "2026-12-01 15:00",
-        "temperature_c": 12.6,
-        "humidity_rh": 57.5,
+        "temperature_c": 12.3,
+        "humidity_rh": 58.5,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.62
+        "vpd_kpa": 0.594
+      },
+      {
+        "timestamp": "2026-12-01 16:00",
+        "temperature_c": 11.45,
+        "humidity_rh": 62.0,
+        "rainfall_mm": 0.0,
+        "leaf_wetness": false,
+        "vpd_kpa": 0.514
       }
     ],
     "TOS03003099": [
@@ -3477,14 +3477,6 @@
     ],
     "TOS11000042": [
       {
-        "timestamp": "2026-11-29 16:00",
-        "temperature_c": 10.35,
-        "humidity_rh": 61.2,
-        "rainfall_mm": 0.0,
-        "leaf_wetness": false,
-        "vpd_kpa": 0.488
-      },
-      {
         "timestamp": "2026-11-29 17:00",
         "temperature_c": 9.28,
         "humidity_rh": 64.8,
@@ -3854,22 +3846,22 @@
       },
       {
         "timestamp": "2026-12-01 15:00",
-        "temperature_c": 11.5,
-        "humidity_rh": 59.0,
+        "temperature_c": 11.3,
+        "humidity_rh": 59.8,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.556
-      }
-    ],
-    "TOS11000041": [
+        "vpd_kpa": 0.539
+      },
       {
-        "timestamp": "2026-11-29 16:00",
-        "temperature_c": 10.42,
+        "timestamp": "2026-12-01 16:00",
+        "temperature_c": 10.4,
         "humidity_rh": 62.5,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.475
-      },
+        "vpd_kpa": 0.473
+      }
+    ],
+    "TOS11000041": [
       {
         "timestamp": "2026-11-29 17:00",
         "temperature_c": 8.38,
@@ -4240,22 +4232,22 @@
       },
       {
         "timestamp": "2026-12-01 15:00",
-        "temperature_c": 10.65,
-        "humidity_rh": 58.5,
+        "temperature_c": 10.5,
+        "humidity_rh": 59.8,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.532
+        "vpd_kpa": 0.511
+      },
+      {
+        "timestamp": "2026-12-01 16:00",
+        "temperature_c": 9.7,
+        "humidity_rh": 62.5,
+        "rainfall_mm": 0.0,
+        "leaf_wetness": false,
+        "vpd_kpa": 0.451
       }
     ],
     "TOS11000037": [
-      {
-        "timestamp": "2026-11-29 16:00",
-        "temperature_c": 8.25,
-        "humidity_rh": 68.5,
-        "rainfall_mm": 0.0,
-        "leaf_wetness": false,
-        "vpd_kpa": 0.344
-      },
       {
         "timestamp": "2026-11-29 17:00",
         "temperature_c": 7.05,
@@ -4626,22 +4618,22 @@
       },
       {
         "timestamp": "2026-12-01 15:00",
-        "temperature_c": 7.9,
-        "humidity_rh": 67.0,
+        "temperature_c": 7.65,
+        "humidity_rh": 67.5,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.352
+        "vpd_kpa": 0.341
+      },
+      {
+        "timestamp": "2026-12-01 16:00",
+        "temperature_c": 6.95,
+        "humidity_rh": 69.0,
+        "rainfall_mm": 0.0,
+        "leaf_wetness": false,
+        "vpd_kpa": 0.31
       }
     ],
     "TOS11000013": [
-      {
-        "timestamp": "2026-11-29 16:00",
-        "temperature_c": 11.25,
-        "humidity_rh": 61.5,
-        "rainfall_mm": 0.0,
-        "leaf_wetness": false,
-        "vpd_kpa": 0.516
-      },
       {
         "timestamp": "2026-11-29 17:00",
         "temperature_c": 9.55,
@@ -5012,11 +5004,19 @@
       },
       {
         "timestamp": "2026-12-01 15:00",
-        "temperature_c": 12.15,
+        "temperature_c": 11.9,
         "humidity_rh": 63.5,
         "rainfall_mm": 0.0,
         "leaf_wetness": false,
-        "vpd_kpa": 0.517
+        "vpd_kpa": 0.509
+      },
+      {
+        "timestamp": "2026-12-01 16:00",
+        "temperature_c": 10.95,
+        "humidity_rh": 67.0,
+        "rainfall_mm": 0.0,
+        "leaf_wetness": false,
+        "vpd_kpa": 0.432
       }
     ]
   }
