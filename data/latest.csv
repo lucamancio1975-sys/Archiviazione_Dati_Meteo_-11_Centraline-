@@ -1,14 +1,14 @@
 ﻿ID_Stazione;Nome_Stazione;Area_Geografica;Ultimo_Timestamp;Temperatura_C;Umidita_Relativa_%;Pioggia_Oraria_mm;Foglia_Bagnata;VPD_kPa
-TOS11000008;Braccagni;Grosseto Nord / Maremma;2026-12-17 19:00;13,1;80,5;0,0;NO;0,294
+TOS11000008;Braccagni;Grosseto Nord / Maremma;2026-12-17 20:00;13,4;79,5;0,0;NO;0,323
 TOS11000006;Capalbio;Maremma Sud / Bassa Toscana;2026-12-17 15:00;15,0;83,0;0,0;NO;0,29
-TOS11000038;Ottavo (Castiglion Fiorentino);Valdichiana / Arezzo;2026-12-17 19:00;11,35;80,5;0,0;NO;0,262
-TOS03002459;Follonica;Maremma Nord / Costa;2026-12-17 19:00;14,15;81,5;0,0;NO;0,299
-TOS03003079;Manciano;Colline del Fiora / Maremma;2026-12-17 19:00;9,62;97,5;0,0;SI;0,03
-TOS11000051;Montenero;Amiata / Val d'Orcia;2026-12-17 19:00;12,1;78,5;0,0;NO;0,311
-TOS11000014;Pitigliano;Area del Tufo / Maremma;2026-12-17 19:00;10,7;86,5;0,0;NO;0,18
-TOS11000005;Rispescia;Grosseto Sud / Parco Maremma;2026-12-17 19:00;13,6;81,0;0,0;NO;0,296
-TOS03003099;S. Donato;Orbetello / Costa d'Argento;2026-12-17 19:00;13,05;86,0;0,0;NO;0,21
-TOS11000042;Stiacciole;Grosseto Est;2026-12-17 19:00;11,75;85,0;0,0;NO;0,207
-TOS11000041;Massa Marittima Valpiana;Colline Metallifere / Maremma;2026-12-17 19:00;12,05;88,0;0,0;NO;0,169
-TOS11000037;Cesa;Valdichiana / Arezzo;2026-12-17 19:00;9,15;86,5;0,0;NO;0,157
-TOS11000013;Casotto dei Pescatori;Marina di Grosseto / Costa;2026-12-17 19:00;12,9;86,0;0,0;NO;0,208
+TOS11000038;Ottavo (Castiglion Fiorentino);Valdichiana / Arezzo;2026-12-17 20:00;11,5;81,0;0,0;NO;0,258
+TOS03002459;Follonica;Maremma Nord / Costa;2026-12-17 20:00;13,7;82,0;0,0;NO;0,282
+TOS03003079;Manciano;Colline del Fiora / Maremma;2026-12-17 20:00;9,52;97,5;0,0;SI;0,03
+TOS11000051;Montenero;Amiata / Val d'Orcia;2026-12-17 20:00;12,8;75,5;0,0;NO;0,355
+TOS11000014;Pitigliano;Area del Tufo / Maremma;2026-12-17 20:00;11,15;87,0;0,0;NO;0,172
+TOS11000005;Rispescia;Grosseto Sud / Parco Maremma;2026-12-17 20:00;13,75;79,0;0,0;NO;0,33
+TOS03003099;S. Donato;Orbetello / Costa d'Argento;2026-12-17 20:00;12,8;85,0;0,0;NO;0,222
+TOS11000042;Stiacciole;Grosseto Est;2026-12-17 20:00;12,55;82,5;0,0;NO;0,255
+TOS11000041;Massa Marittima Valpiana;Colline Metallifere / Maremma;2026-12-17 20:00;12,25;85,5;0,0;NO;0,207
+TOS11000037;Cesa;Valdichiana / Arezzo;2026-12-17 20:00;9,05;89,0;0,0;NO;0,127
+TOS11000013;Casotto dei Pescatori;Marina di Grosseto / Costa;2026-12-17 20:00;12,9;85,5;0,2;SI;0,216
